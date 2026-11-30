@@ -4,11 +4,9 @@
   <template>[MANIFEST]PrimaryMenu.cshtml</template>
 
   <!-- optional JS -->
-  <!--
 	<scripts>
 		<script>[MANIFEST]/AccuMenu.js</script>
 	</scripts>
-	 -->
 
   <!-- optional CSS -->
   <!--
